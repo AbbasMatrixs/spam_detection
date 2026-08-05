@@ -1,4 +1,4 @@
-Email Spam Detection
+# Email Spam Detection
 
 ## Overview
 A Naive Bayes text classifier that predicts whether a message is spam or ham (not spam), using TF-IDF features.
